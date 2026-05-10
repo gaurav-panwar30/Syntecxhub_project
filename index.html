@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Gaurav Panwar — Frontend Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="#hero">Gaurav<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="burger" onclick="this.classList.toggle('o');document.getElementById('m').classList.toggle('open')" aria-label="menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob" id="m">
+  <a href="#about"    onclick="document.getElementById('m').classList.remove('open')">About</a>
+  <a href="#skills"   onclick="document.getElementById('m').classList.remove('open')">Skills</a>
+  <a href="#projects" onclick="document.getElementById('m').classList.remove('open')">Projects</a>
+  <a href="#contact"  onclick="document.getElementById('m').classList.remove('open')">Contact</a>
+</div>
+
+<section id="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="badge">Available for Projects</div>
+      <h1 class="hero-h">Gaurav<br><span>Panwar.</span></h1>
+      <p class="hero-p">Passionate <strong>Frontend Developer</strong> building clean, responsive web experiences with <strong>HTML, CSS & JS</strong>. Interning at Syntecxhub.</p>
+      <div class="btns">
+        <a href="#projects" class="btn btn-fill">View Work ↓</a>
+        <a href="#contact"  class="btn btn-out">Contact Me</a>
+      </div>
+    </div>
+    <div class="card-box">
+      <div class="avatar"><div class="av-in">GP</div></div>
+      <div class="meta"><strong>Gaurav Panwar</strong><span>Frontend Developer</span></div>
+      <div class="stats">
+        <div class="st"><b>3+</b><small>Projects</small></div>
+        <div class="st"><b>1</b><small>Intern</small></div>
+        <div class="st"><b>∞</b><small>Drive</small></div>
+      </div>
+    </div>
+  </div>
+</section> 
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <div class="tag-line rv">01 — About</div>
+        <h2 class="rv">About <em>Me</em></h2>
+        <p class="rv">I'm <strong>Gaurav Panwar</strong>, a frontend developer currently interning at <strong>Syntecxhub</strong>, building real-world projects every week.</p>
+        <p class="rv">I love turning ideas into <strong>pixel-perfect, responsive</strong> interfaces. I focus on clean code, great UX, and modern design patterns.</p>
+        <div class="chips rv">
+          <span class="chip">Clean Code</span><span class="chip">Responsive Design</span>
+          <span class="chip">Fast Learner</span><span class="chip">Team Player</span><span class="chip">Detail Oriented</span>
+        </div>
+      </div>
+      <div>
+        <div class="tag-line rv">Timeline</div>
+        <div class="tl">
+          <div class="tl-row rv"><div class="yr">2026</div><div><h4>Frontend Intern — Syntecxhub</h4><span>Current · Remote</span><p>Building portfolio in HTML & CSS.</p></div></div>
+          <div class="tl-row rv"><div class="yr">2025</div><div><h4>Learned Basic of JavaScript</h4><span>Self-Study</span><p>Completed courses and built multiple personal projects.</p></div></div>
+          <div class="tl-row rv"><div class="yr">2025</div><div><h4>Started Web Development</h4><span>Beginner Journey</span><p>Mastered HTML5 & CSS3 fundamentals.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="tag-line rv">02 — Skills</div>
+    <h2 class="rv">My <em>Toolbox</em></h2>
+    <p class="sub rv">Technologies I use to craft modern web experiences.</p>
+    <div class="sk-grid">
+      <div class="sk-card rv">
+        <h3>🌐 Core Web</h3>
+        <div class="sk-row"><div class="sk-top"><span>HTML5</span><span>92%</span></div><div class="track"><div class="fill" data-w="92"></div></div></div>
+        <div class="sk-row"><div class="sk-top"><span>CSS3</span><span>80%</span></div><div class="track"><div class="fill" data-w="88"></div></div></div>
+        <div class="sk-row"><div class="sk-top"><span>JavaScript</span><span>40%</span></div><div class="track"><div class="fill" data-w="74"></div></div></div>
+      </div>
+      <div class="sk-card rv">
+        <h3>🛠️ Dev Tools</h3>
+        <div class="sk-row"><div class="sk-top"><span>Git & GitHub</span><span>50%</span></div><div class="track"><div class="fill" data-w="83"></div></div></div>
+        <div class="sk-row"><div class="sk-top"><span>VS Code</span><span>92%</span></div><div class="track"><div class="fill" data-w="92"></div></div></div>
+        <div class="sk-row"><div class="sk-top"><span>Figma (Basic)</span><span>50%</span></div><div class="track"><div class="fill" data-w="58"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="tag-line rv">03 — Projects</div>
+    <h2 class="rv">Things I've <em>Built</em></h2>
+    <p class="sub rv">Real projects from my Syntecxhub internship.</p>
+    <div class="pj-grid">
+      <div class="pj-card rv">
+        <div class="pj-thumb"><div class="pj-bg" style="background:linear-gradient(135deg,#1a0a2e,#0a1a2e)"></div>🧑‍💻</div>
+        <div class="pj-body">
+          <div class="pj-tags"><span class="pj-tag">HTML</span><span class="pj-tag">CSS</span></div>
+          <h3>Portfolio Website</h3>
+          <p>Responsive single-page portfolio with smooth scroll, hover effects & modern dark UI.</p>
+          <div class="pj-links"><a href="#" class="pj-link">↗ Live Demo</a><a href="#" class="pj-link">⌥ GitHub</a></div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="ct-grid">
+      <div>
+        <div class="tag-line rv">04 — Contact</div>
+        <h2 class="rv">Let's work <em>together</em></h2>
+        <p class="ct-note rv">Have a project or just want to <strong>say hi?</strong> I'd love to hear from you.</p>
+        <div class="ct-chips">
+          <a href="gp301252006@gmail.com" class="ct-chip rv">✉️ &nbsp;gp301252006@gmail.com</a>
+          <a href="https://www.linkedin.com/in/gaurav-panwar-a84706316/" target="_blank" class="ct-chip rv">💼 &nbsp;https://www.linkedin.com/in/gaurav-panwar-a84706316/</a>
+          <a href="https://github.com/gaurav-panwar30" target="_blank" class="ct-chip rv">🐙 &nbsp;https://github.com/gaurav-panwar30</a>
+        </div>
+      </div>
+      <div class="form rv">
+        <div class="row2">
+          <div class="field"><label>Name</label><input type="text" placeholder="Your name"/></div>
+          <div class="field"><label>Email</label><input type="email" placeholder="you@email.com"/></div>
+        </div>
+        <div class="field"><label>Subject</label><input type="text" placeholder="What's this about?"/></div>
+        <div class="field"><label>Message</label><textarea placeholder="Tell me more…"></textarea></div>
+        <button class="btn btn-fill" style="align-self:flex-start">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Gaurav Panwar · Syntecxhub Frontend Internship</p>
+  <div class="socs">
+    <a href="#" class="soc">🐙</a><a href="#" class="soc">💼</a><a href="#" class="soc">🐦</a>
+  </div>
+</footer>
+
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');obs.unobserve(x.target)}}),{threshold:.1});
+  document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+  const bObs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');bObs.unobserve(x.target)}}),{threshold:.2});
+  document.querySelectorAll('.sk-card').forEach(c=>bObs.observe(c));
+</script>
+</body>
+</html>
